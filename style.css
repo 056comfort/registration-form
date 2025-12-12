@@ -1,0 +1,33 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 400px;
+    margin: 30px auto;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #003366;
+}
+
+input, button {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+button {
+    margin-top: 20px;
+    background:  #0066cc;
+    color: white;
+}
+
+/* Form Container */
+form {
+    background: rgb(3, 0, 0);
+    width: 350px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0px 0px 12px rgba(25, 1, 1, 0.2);
+}
